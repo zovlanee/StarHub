@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://star-scripts.com/api/run/Dex1gQ03fmUrP4aFUMNVpSg3v9eUu1sP"))()
+loadstring(game:HttpGet("https://project-reverse.org/api/run/967228846f5441cb91f5c01a36c649a7"))()
